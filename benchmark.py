@@ -6,7 +6,7 @@ from dataclasses import replace
 from pathlib import Path
 from statistics import median
 
-from compression import EXPERIMENT_K, MEASUREMENT_COLUMNS, compress_image, load_image, measurement
+from color_quantization import EXPERIMENT_K, MEASUREMENT_COLUMNS, compress_image, load_image, measurement
 
 
 ASSETS = Path(__file__).resolve().parent / "assets"
@@ -50,3 +50,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

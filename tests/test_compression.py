@@ -6,7 +6,7 @@ from io import BytesIO
 import numpy as np
 from PIL import Image
 
-from compression import compress_image, load_image
+from color_quantization import compress_image, load_image
 
 
 def encode(image):
@@ -57,3 +57,4 @@ class CompressionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

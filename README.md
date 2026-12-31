@@ -37,7 +37,7 @@ Trên ảnh hồ mùa thu PNG, tăng K từ 8 lên 64 làm PSNR tăng từ **22,
 
 ## Thuật toán và mã nguồn
 
-- [compression.py](compression.py) đọc ảnh RGB với nền trắng cho vùng trong suốt, lấy mẫu tối đa 24.000 pixel và học K-means++ với trọng số theo tần suất màu. Sau khi làm tròn tâm RGB, mã gán lại toàn bộ pixel vào tâm gần nhất rồi xuất PNG dạng bảng màu 1, 2, 4 hoặc 8 bit mỗi pixel.
+- [color_quantization.py](color_quantization.py) đọc ảnh RGB với nền trắng cho vùng trong suốt, lấy mẫu tối đa 24.000 pixel và học K-means++ với trọng số theo tần suất màu. Sau khi làm tròn tâm RGB, mã gán lại toàn bộ pixel vào tâm gần nhất rồi xuất PNG dạng bảng màu 1, 2, 4 hoặc 8 bit mỗi pixel.
 - [app.py](app.py) triển khai giao diện và sử dụng trực tiếp hàm nén Python.
 - [benchmark.py](benchmark.py) chạy cùng hàm nén từ dòng lệnh và lưu CSV.
 
@@ -50,7 +50,7 @@ Tài liệu tham khảo chính là bài *Improving the Performance of K-Means fo
 ```text
 chromalab-kmeans/
 ├── app.py                  # Giao diện web Streamlit
-├── compression.py          # Thuật toán lượng tử hóa màu và mã hóa PNG
+├── color_quantization.py          # Thuật toán lượng tử hóa màu và mã hóa PNG
 ├── benchmark.py            # Chạy thực nghiệm từ dòng lệnh
 ├── assets/                 # Ba ảnh mẫu minh họa
 ├── results/                # Số liệu thực nghiệm đã lưu
@@ -66,4 +66,5 @@ python -m unittest discover -s tests -v
 ```
 
 Chương trình không bảo đảm tệp PNG đầu ra luôn nhỏ hơn ảnh nguồn, đặc biệt với JPEG đã nén. Kết quả phụ thuộc nội dung, định dạng đầu vào và số cụm K. Thời gian thực thi là thông tin bổ sung; báo cáo tập trung vào MSE, PSNR, dung lượng tệp và tỷ lệ nén.
+
 

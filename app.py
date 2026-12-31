@@ -10,7 +10,7 @@ import numpy as np
 import streamlit as st
 from PIL import Image
 
-from compression import (
+from color_quantization import (
     EXPERIMENT_K, MEASUREMENT_COLUMNS, CompressionResult, SourceImage,
     compress_image, load_image, measurement,
 )
@@ -235,4 +235,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
 
