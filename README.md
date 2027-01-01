@@ -19,7 +19,7 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-Mở [http://localhost:8501](http://localhost:8501). Chọn ảnh mẫu hoặc tải một tệp PNG, JPEG, WebP, BMP hay AVIF. Giới hạn tệp là 25 MiB, 4 triệu pixel và 4.096 pixel mỗi cạnh. Ảnh tải lên được xử lý trong phiên Streamlit trên máy chạy ứng dụng.
+Mở [http://localhost:8501](http://localhost:8501). Chọn ảnh mẫu hoặc tải một tệp PNG, JPEG, WebP, BMP hay AVIF. Giới hạn tệp là 25 MiB, 8.847.360 pixel và 4.096 pixel mỗi cạnh (hỗ trợ 4K UHD 3840 × 2160 và DCI 4K 4096 × 2160). Ảnh tải lên được xử lý trong phiên Streamlit trên máy chạy ứng dụng.
 
 ## Chạy lại thực nghiệm
 

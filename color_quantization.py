@@ -16,7 +16,7 @@ from threadpoolctl import threadpool_limits
 EXPERIMENT_K = (8, 16, 32, 64)
 SEED = 42
 MAX_SAMPLE = 24_000
-MAX_PIXELS = 4_000_000
+MAX_PIXELS = 4096 * 2160
 MAX_SIDE = 4096
 MAX_FILE_BYTES = 25 * 1024 * 1024
 ASSIGNMENT_BATCH = 65_536
@@ -64,7 +64,7 @@ def load_image(payload: bytes) -> SourceImage:
             if image.format not in FORMATS:
                 raise ValueError("Định dạng được hỗ trợ gồm PNG, JPEG, WebP, BMP và AVIF.")
             if image.width * image.height > MAX_PIXELS or max(image.size) > MAX_SIDE:
-                raise ValueError("Ảnh cần có tối đa 4 triệu pixel và mỗi cạnh tối đa 4.096 pixel.")
+                raise ValueError("Ảnh cần có tối đa 8.847.360 pixel và mỗi cạnh tối đa 4.096 pixel.")
             oriented = ImageOps.exif_transpose(image)
             rgba = oriented.convert("RGBA")
             white = Image.new("RGBA", rgba.size, "white")

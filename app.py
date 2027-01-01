@@ -164,7 +164,7 @@ def main() -> None:
             payload = (ASSETS / filename).read_bytes()
         else:
             upload = st.file_uploader("Tệp ảnh", type=["png", "jpg", "jpeg", "webp", "bmp", "avif"])
-            st.caption("Tối đa 25 MiB, 4 triệu pixel và 4.096 pixel mỗi cạnh.")
+            st.caption("Tối đa 25 MiB, 8.847.360 pixel và 4.096 pixel mỗi cạnh.")
             if upload is None:
                 st.info("Chọn một ảnh để bắt đầu.", icon=":material/upload:")
                 return
